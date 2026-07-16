@@ -1,0 +1,5 @@
+1. El usuario crea una causa 
+2. Se realiza la publicación de la cusa
+3. los otros usuarios pueden revisar la causa y decidir si la van a apoyar 
+4. El sistema crea la documentación con el conteo de apoyo para ser presentado a las entidades encargadas de la revisión
+5.  El sistema notifica como va el proceso

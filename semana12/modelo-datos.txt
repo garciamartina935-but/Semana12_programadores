@@ -1,0 +1,2 @@
+Causa: sirve para guardar las problemáticas o iniciativas comunitarias que los ciudadanos registran, permitiendo su visibilidad, organización y seguimiento dentro de la plataforma.
+Apoyo: sirve para registrar la participación de los ciudadanos en cada causa, permitiendo medir el nivel de apoyo y fomentar la interacción comunitaria.
